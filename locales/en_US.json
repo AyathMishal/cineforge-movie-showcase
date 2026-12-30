@@ -1,0 +1,141 @@
+{
+  "code": "en_US",
+  "name": "English (USA)",
+  "flag": "🇺🇸",
+  "fakerLocale": "en_US",
+  "genres": [
+    { "id": "scifi", "label": "Sci-Fi", "sceneTheme": "scifi" },
+    { "id": "action", "label": "Action", "sceneTheme": "action" },
+    { "id": "thriller", "label": "Thriller", "sceneTheme": "noir" },
+    { "id": "horror", "label": "Horror", "sceneTheme": "horror" },
+    { "id": "drama", "label": "Drama", "sceneTheme": "romance" },
+    { "id": "romance", "label": "Romance", "sceneTheme": "romance" },
+    { "id": "fantasy", "label": "Fantasy", "sceneTheme": "fantasy" },
+    { "id": "adventure", "label": "Adventure", "sceneTheme": "fantasy" },
+    { "id": "mystery", "label": "Mystery", "sceneTheme": "horror" },
+    { "id": "crime", "label": "Crime", "sceneTheme": "noir" },
+    { "id": "western", "label": "Western", "sceneTheme": "western" },
+    { "id": "cyberpunk", "label": "Cyberpunk", "sceneTheme": "scifi" },
+    { "id": "comedy", "label": "Comedy", "sceneTheme": "western" },
+    { "id": "war", "label": "War", "sceneTheme": "action" }
+  ],
+  "titleTemplates": [
+    "The {adj} {noun}",
+    "{noun} of {abstract}",
+    "The {role}'s {noun}",
+    "{verbIng} {noun}",
+    "{number} {noun}s",
+    "Beyond the {adj} {noun}",
+    "Last {noun} in {place}",
+    "{place}: {subtitle}",
+    "{person} and the {adj} {noun}",
+    "Before the {abstract}",
+    "A {adj} {abstract}",
+    "{noun} in the {noun2}",
+    "The {place} {noun}",
+    "Shadow of the {noun}"
+  ],
+  "words": {
+    "adjectives": [
+      "Obsidian", "Crimson", "Silent", "Electric", "Hollow", "Velvet", "Shattered",
+      "Golden", "Infinite", "Broken", "Forgotten", "Neon", "Frozen", "Wild",
+      "Phantom", "Glass", "Midnight", "Iron", "Pale", "Radiant", "Bitter",
+      "Astral", "Cursed", "Hidden", "Savage", "Luminous", "Restless", "Final",
+      "Wicked", "Emerald", "Solitary", "Distant", "Relentless", "Secret", "Burning"
+    ],
+    "nouns": [
+      "Horizon", "Protocol", "Compass", "Signal", "Echo", "Meridian", "Crown",
+      "Harbor", "Vault", "Cipher", "Pendulum", "Lighthouse", "Engine", "Vortex",
+      "Canyon", "Mirage", "Cathedral", "Orbit", "Labyrinth", "Fortress", "Lantern",
+      "Blade", "Train", "Satellite", "Archive", "Bridge", "Tide", "Spire",
+      "Mask", "Star", "Empire", "Circuit", "Winter", "River", "Frontier",
+      "Dagger", "Clock", "Threshold", "Beacon", "Abyss"
+    ],
+    "abstracts": [
+      "Tomorrow", "Silence", "Memory", "Redemption", "Entropy", "Gravity", "Mercy",
+      "Vengeance", "Eternity", "Chaos", "Illusion", "Destiny", "Solitude", "Fury",
+      "Grace", "Deception", "Hope", "Ashes", "Thunder", "Dusk", "Dawn", "Truth",
+      "Regret", "Glory", "Wonder", "Fear", "Static", "Fire", "Glass", "Time"
+    ],
+    "places": [
+      "New Kyoto", "Sector 9", "Valoria", "Blackwater", "Redwood", "Aethelgard",
+      "Cairo", "Verona", "Anchorage", "Nevada", "Tangier", "Novosibirsk",
+      "Caldera", "Pacific", "The Wastes", "Highland", "Port Mercy", "Babylon",
+      "Solstice", "Avalon", "Arcadia", "Valkyrie", "Outpost 4", "Kowloon", "Soho"
+    ],
+    "roles": [
+      "Cartographer", "Watchmaker", "Alchemist", "Navigator", "Smuggler", "Detective",
+      "Astronomer", "Mercenary", "Architect", "Outlaw", "Conductor", "Courier",
+      "Keeper", "warden", "Sniper", "Ghost", "Diplomat", "Pilot", "Sculptor", "Spy"
+    ],
+    "verbsIng": [
+      "Chasing", "Breaking", "Forgetting", "Awakening", "Crossing", "Burning",
+      "Hunting", "Escaping", "Stealing", "Watching", "Surviving", "Finding",
+      "Defying", "Building", "Leaving", "Entering", "Decoding", "Reclaiming",
+      "Shattering", "Running"
+    ],
+    "numbers": [
+      "Seven", "Twelve", "Zero", "Nine", "Forty", "Three", "Hundred",
+      "Thirteen", "Eight", "Two", "Five", "Six", "Eleven", "Thousand", "First"
+    ],
+    "subtitles": [
+      "The Awakening", "Zero Hour", "Part II", "The Reckoning", "New Dawn",
+      "Reloaded", "Bloodline", "Resurgence", "The Last Stand", "Origin",
+      "Aftermath", "Ascension", "Endgame", "The Missing Chapter", "Eclipse",
+      "Overdrive", "Revolution", "The Fall", "Genesis", "No Return"
+    ]
+  },
+  "trailerCards": {
+    "openingTags": [
+      "THIS FALL",
+      "COMING SOON",
+      "ONLY IN THEATERS",
+      "THIS WINTER",
+      "A NEW VISION",
+      "EXPERIENCE THE UNKNOWN"
+    ],
+    "starringPrefix": "STARRING",
+    "directedByPrefix": "A FILM FEATURING",
+    "taglines": [
+      "EVERY SIGNAL LEAVES A TRACE.",
+      "SOME DOORS WERE NEVER MEANT TO OPEN.",
+      "WHEN TIME RUNS OUT, ONLY COURAGE REMAINS.",
+      "THE PAST IS NEVER TRULY BURIED.",
+      "ONE CHOICE WILL CHANGE EVERYTHING.",
+      "SILENCE IS THE LOUDEST WARNING.",
+      "BEYOND THE EDGE OF THE MAP.",
+      "TRUTH HAS A PRICE.",
+      "NOTHING STAYS HIDDEN FOREVER.",
+      "THE NIGHT BELONGS TO THE BRAVE.",
+      "EVEN SHADOWS HAVE SECRETS.",
+      "NO ONE ESCAPES THE HORIZON."
+    ],
+    "releaseLabels": [
+      "IN IMAX & REALD 3D",
+      "WORLDWIDE PREMIERE",
+      "IN CINEMAS EVERYWHERE",
+      "LIMITED THEATRICAL RELEASE"
+    ]
+  },
+  "reviewTemplates": [
+    "An unforgettable {genre} ride. {actor} delivers a career-best performance, and the {aspect} kept me hooked from the opening frame.",
+    "'{title}' balances razor-sharp tension with surprising heart. The {aspect} alone is worth the price of admission.",
+    "A bold, atmospheric triumph. While the pacing dips briefly mid-way, {actor} commands every scene with effortless charisma.",
+    "Visually arresting and emotionally resonant. The {aspect} elevates '{title}' well above typical {genre} fare.",
+    "Cleverly constructed and relentlessly entertaining. I walked in expecting standard {genre} tropes and left genuinely floored.",
+    "The {aspect} is phenomenal, though the finale feels slightly rushed. Still, {actor} makes '{title}' impossible to look away from.",
+    "Dark, stylish, and deeply immersive. Fans of {genre} cinema will find plenty to dissect here.",
+    "'{title}' proves that smart storytelling and stunning {aspect} still belong on the biggest screen possible.",
+    "A slow-burn masterpiece that rewards patience. {actor} brings quiet intensity to every single moment.",
+    "Loud, kinetic, and unapologetically fun. The {aspect} hits like a freight train.",
+    "Unexpectedly moving. Beneath all the {genre} spectacle lies a story about resilience that lingers for days.",
+    "Tightly edited with a pulse-pounding score. One of the strongest {genre} releases in recent memory.",
+    "Ambitious and visually daring, even when the plot takes a few wild detours. {actor} anchors the chaos brilliantly.",
+    "Pure cinematic escapism. From the first shot to the final credits, '{title}' never loses its grip."
+  ],
+  "reviewAspects": [
+    "cinematography", "musical score", "sound design", "production design",
+    "third-act twist", "ensemble chemistry", "lighting", "world-building",
+    "editing", "visual effects"
+  ]
+}

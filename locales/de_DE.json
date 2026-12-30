@@ -1,0 +1,123 @@
+{
+  "code": "de_DE",
+  "name": "Deutsch (Deutschland)",
+  "flag": "🇩🇪",
+  "fakerLocale": "de",
+  "genres": [
+    { "id": "scifi", "label": "Science-Fiction", "sceneTheme": "scifi" },
+    { "id": "action", "label": "Action", "sceneTheme": "action" },
+    { "id": "thriller", "label": "Thriller", "sceneTheme": "noir" },
+    { "id": "horror", "label": "Horror", "sceneTheme": "horror" },
+    { "id": "drama", "label": "Drama", "sceneTheme": "romance" },
+    { "id": "romance", "label": "Romantik", "sceneTheme": "romance" },
+    { "id": "fantasy", "label": "Fantasy", "sceneTheme": "fantasy" },
+    { "id": "adventure", "label": "Abenteuer", "sceneTheme": "fantasy" },
+    { "id": "mystery", "label": "Mystery", "sceneTheme": "horror" },
+    { "id": "crime", "label": "Krimi", "sceneTheme": "noir" },
+    { "id": "western", "label": "Western", "sceneTheme": "western" },
+    { "id": "cyberpunk", "label": "Cyberpunk", "sceneTheme": "scifi" },
+    { "id": "comedy", "label": "Komödie", "sceneTheme": "western" },
+    { "id": "war", "label": "Kriegsfilm", "sceneTheme": "action" }
+  ],
+  "titleTemplates": [
+    "Der {adj} {noun}",
+    "{noun} der {abstract}",
+    "Das Geheimnis des {role}s",
+    "Jenseits des {noun}s",
+    "{number} {noun}e",
+    "Letzter {noun} in {place}",
+    "{place}: {subtitle}",
+    "{person} und der {adj} {noun}",
+    "Vor der {abstract}",
+    "Schatten über {place}",
+    "{noun} im {noun2}",
+    "Die {adj} {abstract}",
+    "Im Zeichen des {noun}s",
+    "Nacht über {place}"
+  ],
+  "words": {
+    "adjectives": [
+      "Stille", "Eiserne", "Schwarze", "Goldene", "Verlorene", "Kalte", "Letzte",
+      "Fremde", "Tiefe", "Brennende", "Dunkle", "Ewige", "Zerbrochene", "Blinde",
+      "Alte", "Neue", "Graue", "Rote", "Gläserne", "Wilde", "Heimliche",
+      "Unendliche", "Scharfe", "Ferne", "Starke", "Leise", "Bitternis", "Helle"
+    ],
+    "nouns": [
+      "Horizont", "Kompass", "Schlüssel", "Turm", "Bahnhof", "Spiegel", "Nebel",
+      "Hafen", "Zug", "Berg", "Fluss", "Pakt", "Code", "Schatten", "Stern",
+      "Brief", "Sturm", "Weg", "Ruf", "Klang", "Kreis", "Blick", "Plan",
+      "Traum", "Wald", "Ozean", "Funk", "Thron", "Pfeil", "Sand"
+    ],
+    "abstracts": [
+      "Stille", "Erinnerung", "Freiheit", "Wahrheit", "Nacht", "Angst", "Hoffnung",
+      "Zeit", "Rache", "Gnade", "Schuld", "Macht", "Zukunft", "Kälte", "Ehre",
+      "Dämmerung", "Flucht", "Einsamkeit", "Vernunft", "Gewalt"
+    ],
+    "places": [
+      "Berlin", "Hamburg", "Wien", "Nordsee", "Alpen", "Rheintal", "Krakau",
+      "Zürich", "Sektor 4", "Bremerhaven", "Schwarzwald", "Dresden", "Leipzig",
+      "München", "Kiel", "Rügen", "Prag", "Basaltstadt", "Arkadien", "Neustadt"
+    ],
+    "roles": [
+      "Kartograph", "Uhrmacher", "Detektiv", "Pilot", "Schmuggler", "Architekt",
+      "Kurier", "Wächter", "Alchemist", "Diplomat", "Kapitän", "Spion",
+      "Kommissar", "Jäger", "Maler", "Astronom"
+    ],
+    "verbsIng": [
+      "Jagen", "Fliehen", "Brechen", "Suchen", "Schweigen", "Brennen",
+      "Erwachen", "Kämpfen", "Verlieren", "Finden", "Bleiben", "Fallen"
+    ],
+    "numbers": [
+      "Sieben", "Zwölf", "Null", "Neun", "Drei", "Vierzig", "Dreizehn",
+      "Acht", "Zwei", "Fünf", "Hundert", "Erste"
+    ],
+    "subtitles": [
+      "Das Erwachen", "Stunde Null", "Teil II", "Die Abrechnung", "Neuer Morgen",
+      "Rückkehr", "Blutlinie", "Der letzte Zug", "Ursprung", "Nachbeben",
+      "Aufstieg", "Endspiel", "Das verlorene Kapitel", "Finsternis", "Kein Zurück"
+    ]
+  },
+  "trailerCards": {
+    "openingTags": [
+      "DIESEN HERBST",
+      "DEMNÄCHST IM KINO",
+      "NUR IM KINO",
+      "DIESEN WINTER",
+      "EINE NEUE ÄRA",
+      "BALD AUF DER LEINWAND"
+    ],
+    "starringPrefix": "MIT",
+    "directedByPrefix": "EIN FILM MIT",
+    "taglines": [
+      "JEDES SIGNAL HINTERLÄSST EINE SPUR.",
+      "MANCHE TÜREN SOLLTEN VERSCHLOSSEN BLEIBEN.",
+      "WENN DIE ZEIT ABLÄUFT, ZÄHLT NUR DER MUT.",
+      "DIE VERGANGENHEIT VERGISST NIE.",
+      "EINE ENTSCHEIDUNG VERÄNDERT ALLES.",
+      "STILLE IST DIE LAUTESTE WARNUNG.",
+      "NICHTS BLEIBT FÜR IMMER VERBORGEN.",
+      "DIE WAHRHEIT HAT IHREN PREIS."
+    ],
+    "releaseLabels": [
+      "IN IMAX & 3D",
+      "WELTPREMIERE",
+      "ÜBERALL IM KINO",
+      "LIMITIERTE KINOVORSTELLUNG"
+    ]
+  },
+  "reviewTemplates": [
+    "Ein unvergessliches {genre}-Erlebnis. {actor} überzeugt auf ganzer Linie und {aspect} fesselt bis zur letzten Minute.",
+    "„{title}“ verbindet messerscharfe Spannung mit großer Emotion. Allein {aspect} ist den Kinobesuch wert.",
+    "Ein mutiges, atmosphärisches Werk. {actor} dominiert jede Szene mit beeindruckender Präsenz.",
+    "Visuell berauschend und tief berührend. {aspect} hebt „{title}“ weit über das übliche {genre}-Kino hinaus.",
+    "Klug inszeniert und packend bis zum Schluss. Einer der stärksten {genre}-Filme des Jahres.",
+    "Grandiose {aspect}, auch wenn das Finale etwas gehetzt wirkt. Dennoch lässt {actor} einen keine Sekunde los.",
+    "Düster, stilvoll und extrem intensiv. Fans des {genre}-Genres kommen voll auf ihre Kosten.",
+    "Reines Kino! Vom ersten Bild bis zum Abspann verliert „{title}“ niemals seine Sogwirkung."
+  ],
+  "reviewAspects": [
+    "die Kameraarbeit", "die Filmmusik", "das Sounddesign", "das Szenenbild",
+    "die Wendung im Finale", "die Chemie im Ensemble", "die Lichtsetzung",
+    "der Schnitt", "die visuelle Gestaltung"
+  ]
+}

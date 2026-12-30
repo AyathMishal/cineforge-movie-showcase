@@ -1,0 +1,104 @@
+{
+  "code": "ja_JP",
+  "name": "日本語 (日本)",
+  "flag": "🇯🇵",
+  "fakerLocale": "ja",
+  "genres": [
+    { "id": "scifi", "label": "SF", "sceneTheme": "scifi" },
+    { "id": "action", "label": "アクション", "sceneTheme": "action" },
+    { "id": "thriller", "label": "スリラー", "sceneTheme": "noir" },
+    { "id": "horror", "label": "ホラー", "sceneTheme": "horror" },
+    { "id": "drama", "label": "ドラマ", "sceneTheme": "romance" },
+    { "id": "romance", "label": "ロマンス", "sceneTheme": "romance" },
+    { "id": "fantasy", "label": "ファンタジー", "sceneTheme": "fantasy" },
+    { "id": "adventure", "label": "アドベンチャー", "sceneTheme": "fantasy" },
+    { "id": "mystery", "label": "ミステリー", "sceneTheme": "horror" },
+    { "id": "crime", "label": "クライム", "sceneTheme": "noir" },
+    { "id": "western", "label": "西部劇", "sceneTheme": "western" },
+    { "id": "cyberpunk", "label": "サイバーパンク", "sceneTheme": "scifi" },
+    { "id": "comedy", "label": "コメディ", "sceneTheme": "western" },
+    { "id": "war", "label": "戦争", "sceneTheme": "action" }
+  ],
+  "titleTemplates": [
+    "{adj}{noun}",
+    "{abstract}の{noun}",
+    "{role}の{noun}",
+    "{place}の{noun}",
+    "{number}つの{noun}",
+    "{noun}を越えて",
+    "最後の{noun}",
+    "{place}：{subtitle}",
+    "{person}と{adj}{noun}",
+    "{abstract}の前夜",
+    "消えた{noun}",
+    "{noun}の記憶"
+  ],
+  "words": {
+    "adjectives": [
+      "静かな", "蒼い", "紅の", "失われた", "最後の", "凍てつく", "永遠の",
+      "黒い", "黄金の", "見えない", "遠い", "燃える", "壊れた", "深い",
+      "無垢な", "孤高の", "銀の", "真夜中の", "約束の", "未知なる"
+    ],
+    "nouns": [
+      "地平線", "羅針盤", "信号", "残響", "境界", "王冠", "港",
+      "暗号", "灯台", "軌道", "迷宮", "要塞", "刃", "列車",
+      "衛星", "橋", "仮面", "星", "帝国", "回路", "冬", "川"
+    ],
+    "abstracts": [
+      "沈黙", "記憶", "明日", "贖罪", "重力", "復讐", "永遠",
+      "混沌", "幻想", "運命", "孤独", "希望", "夜明け", "真実", "時間"
+    ],
+    "places": [
+      "新東京", "第9区", "横浜", "京都", "札幌", "九龍",
+      "アルカディア", "北海", "砂漠", "深海", "月面基地"
+    ],
+    "roles": [
+      "地図職人", "時計師", "探偵", "航海士", "建築家", "配達人",
+      "守護者", "錬金術師", "外交官", "パイロット", "観測者"
+    ],
+    "verbsIng": [
+      "追走", "覚醒", "脱出", "帰還", "再生"
+    ],
+    "numbers": [
+      "七", "十二", "零", "九", "三", "十三", "百", "第一"
+    ],
+    "subtitles": [
+      "覚醒", "ゼロ・アワー", "第二章", "決着", "新たなる夜明け",
+      "起源", "余波", "最終決戦", "日食", "帰還不能点"
+    ]
+  },
+  "trailerCards": {
+    "openingTags": [
+      "今秋公開",
+      "近日公開",
+      "劇場限定公開",
+      "今冬公開",
+      "新たなる伝説"
+    ],
+    "starringPrefix": "主演",
+    "directedByPrefix": "出演",
+    "taglines": [
+      "すべての信号に、痕跡が残る。",
+      "開けてはならない扉がある。",
+      "時が尽きるとき、勇気だけが試される。",
+      "過去は決して消えない。",
+      "ひとつの選択が、すべてを変える。",
+      "真実には代償が伴う。"
+    ],
+    "releaseLabels": [
+      "IMAX & 3D 同時公開",
+      "世界同時プレミア",
+      "全国ロードショー"
+    ]
+  },
+  "reviewTemplates": [
+    "忘れられない{genre}体験。{actor}の熱演と{aspect}が最初から最後まで観客を引き込む。",
+    "『{title}』は緊迫感と深い感動を見事に両立させている。{aspect}だけでも劇場で観る価値がある。",
+    "大胆で映像美にあふれた一作。{actor}がすべてのシーンで圧倒的な存在感を放つ。",
+    "圧倒的な映像と音響。{aspect}が『{title}』を通常の{genre}映画の枠を超えた傑作に押し上げている。",
+    "緻密な構成と息を呑む展開。近年でも屈指の{genre}作品。"
+  ],
+  "reviewAspects": [
+    "撮影技術", "音楽", "音響デザイン", "美術", "終盤の展開", "キャストの演技", "ライティング"
+  ]
+}
