@@ -5,7 +5,11 @@ import { Faker, allLocales, en } from '@faker-js/faker';
 import type { LocaleData } from './types.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const LOCALES_DIR = path.resolve(__dirname, '..', 'locales');
+const candidateDirs = [
+  path.resolve(__dirname, '..', 'locales'),
+  path.resolve(process.cwd(), 'locales'),
+];
+const LOCALES_DIR = candidateDirs.find((d) => fs.existsSync(d)) ?? candidateDirs[0];
 
 export interface LoadedLocale {
   data: LocaleData;

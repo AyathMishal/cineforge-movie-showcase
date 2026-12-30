@@ -61,6 +61,10 @@ if (fs.existsSync(distPath)) {
   });
 }
 
-app.listen(PORT, () => {
-  console.log(`CineForge server running on http://localhost:${PORT}`);
-});
+export { app };
+
+if (!process.env.VERCEL) {
+  app.listen(PORT, () => {
+    console.log(`CineForge server running on http://localhost:${PORT}`);
+  });
+}
